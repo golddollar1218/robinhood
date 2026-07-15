@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROBINHOOD | The Official RobinHood Mascot</title>
+  <meta name="description" content="The Official RobinHood Mascot on RobinHood. View the contract, follow ROBINHOOD on X, join Telegram, and explore the token chart." />
+  <meta name="keywords" content="ROBINHOOD, RobinHood Mascot, Memecoin, Crypto, $ROBINHOOD" />
+  <link rel="icon" type="image/x-icon" href="img/favicon/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ROBINHOOD" />
+  <meta property="og:description" content="The Official RobinHood Mascot on RobinHood" />
+  <meta property="og:image" content="img/robinhood-header.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ROBINHOOD" />
+  <meta name="twitter:description" content="The Official RobinHood Mascot on RobinHood" />
+  <meta name="twitter:image" content="img/robinhood-header.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="ROBINHOOD home">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-text">ROBINHOOD</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#token">Token</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#community">Community</a>
+    </nav>
+    <a class="nav-cta" href="https://dexscreener.com/robinhood/0x8aac0c4c9236096aa79262b0a53a683979ed8c7a" target="_blank" rel="noopener noreferrer">Chart</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Hero">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="hero-kicker">The Official RobinHood Mascot</p>
+        <h1 class="hero-brand">
+          <span>ROBIN</span><span class="hero-brand-accent">HOOD</span>
+        </h1>
+        <p class="hero-lede">Built different. Winking harder. Living on RobinHood.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://dexscreener.com/robinhood/0x8aac0c4c9236096aa79262b0a53a683979ed8c7a" target="_blank" rel="noopener noreferrer">View Chart</a>
+          <a class="btn btn-ghost" href="https://t.me/robin_hood_meme" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <button class="btn btn-ghost" type="button" id="copy-ca-hero" data-ca="0x79fe86b963255ce884bdcac6388c50a599ba277f">Copy CA</button>
+        </div>
+      </div>
+      <button class="hero-mascot" type="button" id="mascot-btn" aria-label="Click to interact with mascot">
+        <img src="img/mascot/robinhood-mascot.jpg" alt="ROBINHOOD buff cat mascot" width="720" height="900" decoding="async" />
+      </button>
+      <p class="mascot-toast" id="mascot-toast" hidden></p>
+    </section>
+
+    <section class="token" id="token">
+      <div class="section-inner">
+        <h2 class="section-title">Contract</h2>
+        <p class="section-lede">One address. One mascot. One mission on RobinHood.</p>
+        <div class="ca-row">
+          <code class="ca-address" id="ca-display">0x79fe86b963255ce884bdcac6388c50a599ba277f</code>
+          <button class="btn btn-primary" type="button" id="copy-ca" data-ca="0x79fe86b963255ce884bdcac6388c50a599ba277f">Copy</button>
+        </div>
+        <div class="token-links">
+          <a href="https://x.com/robin_hood_meme" target="_blank" rel="noopener noreferrer">Follow on X</a>
+          <a href="https://t.me/robin_hood_meme" target="_blank" rel="noopener noreferrer">Join Telegram</a>
+          <a href="https://t.me/addstickers/ROBINHOOD94" target="_blank" rel="noopener noreferrer">Get Stickers</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="section-inner gallery-head">
+        <h2 class="section-title">Gallery</h2>
+        <p class="section-lede">Mascot moments from the ROBINHOOD timeline.</p>
+      </div>
+      <div class="marquee" data-marquee>
+        <div class="marquee-track" id="marquee-track"></div>
+      </div>
+    </section>
+
+    <section class="community" id="community">
+      <div class="section-inner community-grid">
+        <div class="community-copy">
+          <h2 class="section-title">Join the pack</h2>
+          <p class="section-lede">Chart the moves, share the wink, and keep the mascot energy loud.</p>
+          <div class="community-actions">
+            <a class="btn btn-primary" href="https://x.com/robin_hood_meme" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+            <a class="btn btn-ghost" href="https://t.me/robin_hood_meme" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a class="btn btn-ghost" href="https://dexscreener.com/robinhood/0x8aac0c4c9236096aa79262b0a53a683979ed8c7a" target="_blank" rel="noopener noreferrer">DexScreener</a>
+          </div>
+        </div>
+        <figure class="community-visual">
+          <img src="img/banner.png" alt="ROBINHOOD banner" width="1500" height="500" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">ROBINHOOD</div>
+    <p class="footer-note">Community mascot project. Not affiliated with Robinhood Markets, Inc.</p>
+    <p class="footer-copy">$ROBINHOOD · rhcat.fun</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
